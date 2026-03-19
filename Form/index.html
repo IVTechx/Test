@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Details Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+
+<body class="page">
+    <main class="form-main">
+        <form id="customer-form">
+            <h1 class="title_name page-title">Customer Details</h1>
+            <div class="divider"></div>
+            <section class="section" id="name-section">
+                <h3 class="title_name">Full Name <span class="asterix">*</span></h3>
+                <div class="row">
+                    <div class="field field--half">
+                        <input type="text" id="first_name" name="first_name" class="input" autocomplete="given-name" />
+                        <label class="label" for="first_name">First Name</label>
+                    </div>
+                    <div class="field field--half">
+                        <input type="text" id="last_name" name="last_name" class="input" autocomplete="family-name" />
+                        <label class="label" for="last_name">Last Name</label>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="address-section">
+                <h3 class="title_name">Address <span class="asterix">*</span></h3>
+                <div class="field field--full">
+                    <input type="text" id="street_address" name="street_address" class="input"
+                        autocomplete="address-line1" />
+                    <label class="label" for="street_address">Street Address</label>
+                </div>
+                <div class="field field--full">
+                    <input type="text" id="street_address_2" name="street_address_2" class="input"
+                        autocomplete="address-line2" />
+                    <label class="label" for="street_address_2">Street Address Line 2</label>
+                </div>
+                <div class="row">
+                    <div class="field field--half">
+                        <input type="text" id="city" name="city" class="input" autocomplete="address-level2" />
+                        <label class="label" for="city">City</label>
+                    </div>
+                    <div class="field field--half">
+                        <input type="text" id="state" name="state" class="input" autocomplete="address-level1" />
+                        <label class="label" for="state">State / Province</label>
+                    </div>
+                </div>
+                <div class="field field--full">
+                    <input type="text" id="zip" name="zip" class="input" inputmode="numeric"
+                        autocomplete="postal-code" />
+                    <label class="label" for="zip">Postal / Zip Code</label>
+                </div>
+            </section>
+
+            <section class="section" id="phone-section">
+                <h3 class="title_name">Phone Number <span class="asterix">*</span></h3>
+                <div class="field">
+                    <input type="tel" id="phone_number" name="phone_number" class="input input--half"
+                        placeholder="(000) 000-0000" autocomplete="tel" />
+                </div>
+            </section>
+
+            <section class="section" id="email-section">
+                <h3 class="title_name">E-mail</h3>
+                <div class="field">
+                    <input type="email" id="email" name="email" class="input input--half"
+                        placeholder="ex: email@yahoo.com" autocomplete="email" />
+                    <label class="label" for="email">example@example.com</label>
+                </div>
+            </section>
+
+            <div class="middle-divider"></div>
+
+            <section class="section">
+                <label class="label title_name" for="hear_about">How did you hear about us? <span
+                        class="asterix">*</span></label>
+                <select class="input input--half" name="hear_about" id="hear_about">
+                    <option value="" selected disabled hidden>Please Select</option>
+                    <option value="None">None</option>
+                    <option value="Newspaper">Newspaper</option>
+                    <option value="Internet">Internet</option>
+                    <option value="Magazine">Magazine</option>
+                    <option value="Other">Other (Please specify...)</option>
+                </select>
+                <div id="hidden-other" class="field field--half" hidden>
+                    <label class="label title_name" for="other_source">Other <span class="asterix">*</span></label>
+                    <input type="text" id="other_source" name="other_source" class="input input--half" />
+                </div>
+            </section>
+
+            <section class="section field--full">
+                <label class="label title_name" for="feedback">Feedback about us:</label>
+                <textarea name="feedback" id="feedback" class="input input--textarea"></textarea>
+            </section>
+
+            <section class="section field--full">
+                <label class="label title_name" for="suggestion">Suggestions if any for further improvement:</label>
+                <textarea name="suggestion" id="suggestion" class="input input--textarea"></textarea>
+            </section>
+
+            <section class="section">
+                <p class="title_name">Will you be willing to recommend us?</p>
+                <div>
+                    <input type="checkbox" id="check-yes" name="recommend" value="yes" />
+                    <label class="title_name" for="check-yes">Yes</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="check-maybe" name="recommend" value="maybe" />
+                    <label class="title_name" for="check-maybe">Maybe</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="check-no" name="recommend" value="no" />
+                    <label class="title_name" for="check-no">No</label>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="title_name">Please give reference of any two people whom you feel:</h3>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th class="table-none"></th>
+                                <th class="table_t title_name">Full Name</th>
+                                <th class="table_t title_name">Address</th>
+                                <th class="table_t title_name">Contact Number</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="table_r">1</td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref1_name" name="ref1_name" class="table_input" />
+                                </td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref1_address" name="ref1_address" class="table_input" />
+                                </td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref1_phone" name="ref1_phone" class="table_input" />
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="table_r">2</td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref2_name" name="ref2_name" class="table_input" />
+                                </td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref2_address" name="ref2_address" class="table_input" />
+                                </td>
+                                <td class="table_inside">
+                                    <input type="text" id="ref2_phone" name="ref2_phone" class="table_input" />
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <div class="divider"></div>
+            <button type="submit" id="submit-btn">Submit</button>
+        </form>
+        <div id="thankyou-overlay">
+            <div class="thankyou-container">
+                <img src="images/checkmark.png" alt="Checkmark" class="checkmark">
+                <h2 class="thank_you">Thank You!</h2>
+                <p>Your submission has been received.</p>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+</body>
+
+</html>
